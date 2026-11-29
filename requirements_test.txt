@@ -4,7 +4,7 @@
 # so Home Assistant itself is NOT required.  Only pytest + the third-party
 # libraries the tested modules import directly are needed.
 pytest==9.2.0
-pytest-asyncio==1.4.1.post1
+pytest-asyncio==1.5.0
 # Runs the generated Bright tree's copy of the suite on every core
 # (scripts/bright_build.run_suite, which falls back to one process without it).
 pytest-xdist==3.8.0
@@ -18,7 +18,7 @@ cryptography==50.0.2
 # always ships it (aiohttp depends on it); the stubbed suite needs it pinned.
 yarl==1.25.1
 # The config-flow translation test reads services.yaml (Home Assistant ships PyYAML).
-pyyaml==6.0.3
+pyyaml==6.0.4
 # The stairs-from-plans command (ws_house3d_stairs.py) reads and shrinks each
 # placed plan with Pillow, which Home Assistant always ships; the stubbed suite
 # needs it pinned (tests/test_house3d_stairs.py).
